@@ -92,6 +92,8 @@ In the frontend folder, run `npm.cmd run build`.
 
 ![Movement history and as-of-date balances with CSV export](screenshots/05-movement-history-and-stock-report.png)
 
+## Additional verified captures
+
 ### Stock receipt entry
 
 ![Receive stock form](screenshots/06-receive-stock-form.png)

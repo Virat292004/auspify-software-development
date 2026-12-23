@@ -19,7 +19,7 @@ Four independently runnable full-stack projects developed for the four-week soft
 | --- | --- |
 | ![Student register](task-01-student-management/screenshots/01-student-register.png) | ![Stockroom](task-03-inventory-management/screenshots/01-stock-register.png) |
 | **Staff Directory** | **ExamDesk** |
-| ![Staff directory](task-04-employee-management/screenshots/01-staff-directory.png) | ![ExamDesk](task-05-online-examination/screenshots/01-login.png) |
+| ![Staff directory](task-04-employee-management/screenshots/01-staff-directory.png) | ![ExamDesk student dashboard](task-05-online-examination/screenshots/02-student-dashboard.png) |
 
 ## Technology stack
 

@@ -90,6 +90,8 @@ In the frontend folder, run `npm.cmd run build`.
 
 ![Register after the student was deleted](screenshots/05-deletion-completed.png)
 
+## Additional verified captures
+
 ### Combined search, department and semester filters
 
 ![Combined search filters](screenshots/06-combined-search-filters.png)

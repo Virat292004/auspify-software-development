@@ -4,7 +4,7 @@ An examination portal with separate student and administrator roles, timed multi
 
 ## Preview
 
-![ExamDesk](screenshots/01-login.png)
+![ExamDesk student dashboard during the internship walkthrough](screenshots/02-student-dashboard.png)
 
 ## Features
 
@@ -79,10 +79,6 @@ Take an available exam, submit it, review the score, sign out and use the admini
 
 ## Workflow screenshots
 
-### Login screen with the corrected 4/5 example score
-
-![Login screen with the corrected 4/5 example score](screenshots/01-login.png)
-
 ### Student workspace and available assessments
 
 ![Student workspace and available assessments](screenshots/02-student-dashboard.png)
@@ -118,6 +114,12 @@ Take an available exam, submit it, review the score, sign out and use the admini
 ### Administrator candidate results and CSV export
 
 ![Administrator candidate results and CSV export](screenshots/10-performance-report.png)
+
+## Additional verified captures
+
+### Login screen with the corrected 4/5 example score
+
+![Login screen with the corrected 4/5 example score](screenshots/01-login.png)
 
 ### Test submission confirmation
 

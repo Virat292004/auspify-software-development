@@ -108,6 +108,8 @@ In the frontend folder, run `npm.cmd run build`.
 
 ![Occupied department deletion rejected](screenshots/09-occupied-department-validation.png)
 
+## Additional verified captures
+
 ### Employee transfer form
 
 ![Employee transfer to Quality Assurance](screenshots/10-employee-transfer-form.png)
